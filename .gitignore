@@ -1,0 +1,119 @@
+# =====================
+# IDE и редакторы
+# =====================
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.classpath
+.project
+.settings/
+.metadata/
+*.iml
+*.ipr
+*.iws
+.c9/
+
+# =====================
+# Скомпилированные файлы
+# =====================
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# =====================
+# Архивы и пакеты
+# =====================
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# =====================
+# Логи и БД
+# =====================
+*.log
+*.sql
+*.sqlite
+*.sqlite3
+
+# =====================
+# Файлы ОС
+# =====================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# =====================
+# 1C-Битрикс: загрузки и кэш
+# =====================
+/upload/*
+/bitrix/cache/
+/bitrix/managed_cache/
+/bitrix/backup/
+/bitrix/stack_cache/
+
+# =====================
+# 1C-Битрикс: ядро (исключаем, включаем только нужное)
+# =====================
+/bitrix/*
+!/bitrix/components/
+/bitrix/components/bitrix/
+!/bitrix/templates/
+!/bitrix/php_interface/
+/bitrix/php_interface/dbconn.php
+/bitrix/php_interface/*.bak
+/bitrix/php_interface/crontab/
+/bitrix/modules/*.log
+
+# =====================
+# Логи и временные файлы проекта
+# =====================
+/logs/
+*.log
+*.sql
+*.txt
+*.xml
+*.dt
+
+# =====================
+# Конфигурация (секреты, локальные настройки)
+# =====================
+# Раскомментируйте, если не храните в репозитории:
+# /.htaccess
+# /urlrewrite.php
+
+# =====================
+# Composer (если используете в /local/)
+# =====================
+/local/vendor/
+
+# =====================
+# Node / сборка фронтенда
+# =====================
+node_modules/
+bower_components/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-integrity
+
+# =====================
+# Переменные окружения
+# =====================
+.env
+.env.local
+.env.*.local
