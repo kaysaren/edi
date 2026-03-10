@@ -117,3 +117,17 @@ yarn-error.log*
 .env
 .env.local
 .env.*.local
+
+# =====================
+# Битрикс: файлы и папки, которые не нужно хранить в репозитории
+# =====================
+/bitrix/modules/
+/bitrix/templates/
+/bitrix/php_interface/
+/bitrix/components/
+/bitrix/js/
+/bitrix/css/
+/bitrix/images/
+/bitrix/fonts/
+
+bitrix.mdc
